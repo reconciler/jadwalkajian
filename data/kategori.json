@@ -60,6 +60,12 @@
       "tampil": "Masjid Al-Ikhlas Dukuh Bima"
     },
     {
+      "nama": "Masjid Al-Muhajirin Wal Anshor",
+      "kota": "Depok",
+      "alamat": "Grogol, Limo, Depok",
+      "tampil": "Masjid Al-Muhajirin Wal Anshor"
+    },
+    {
       "nama": "Masjid Alumni IPB Botani Square",
       "kota": "Bogor",
       "alamat": "Botani Square Mall, Bogor",
@@ -235,6 +241,11 @@
       "alias": []
     },
     {
+      "nama": "Abdullah Zaen",
+      "tampil": "Ustadz Dr. Abdullah Zaen",
+      "alias": []
+    },
+    {
       "nama": "Abdurrahman Bustomi",
       "tampil": "KH. Abdurrahman Bustomi, M.A.",
       "alias": []
@@ -312,6 +323,11 @@
     {
       "nama": "Ahmad Fathoni",
       "tampil": "Ust. Ahmad Fathoni, M.E.",
+      "alias": []
+    },
+    {
+      "nama": "Ahmad Ridwan",
+      "tampil": "Ustadz Dr. Ahmad Ridwan, Lc., M.A.",
       "alias": []
     },
     {
@@ -411,6 +427,11 @@
     {
       "nama": "Cecep Rahmat",
       "tampil": "Ustadz DR. Cecep Rahmat, Lc., M.Ag",
+      "alias": []
+    },
+    {
+      "nama": "Daniel Barkah",
+      "tampil": "Ustadz Daniel Barkah",
       "alias": []
     },
     {
@@ -541,6 +562,11 @@
       "alias": []
     },
     {
+      "nama": "Ilham Prayogo",
+      "tampil": "Ustadz Ilham Prayogo",
+      "alias": []
+    },
+    {
       "nama": "Ilham Taufiq Al Makki",
       "tampil": "Ustadz Ilham Taufiq Al Makki, B.Sh",
       "alias": []
@@ -636,6 +662,11 @@
       "alias": []
     },
     {
+      "nama": "Mizan Qudsiyah",
+      "tampil": "Ustadz Mizan Qudsiyah",
+      "alias": []
+    },
+    {
       "nama": "Mizan Qudsiyyah",
       "tampil": "Ustadz Mizan Qudsiyyah, Lc., MA",
       "alias": []
@@ -717,6 +748,11 @@
     {
       "nama": "Muhammad Taufiq Daud",
       "tampil": "Ustadz Muhammad Taufiq Daud, M.Ph., M.A.",
+      "alias": []
+    },
+    {
+      "nama": "Muhammad Ulinnuha",
+      "tampil": "K.H. Dr. Muhammad Ulinnuha, M.A.",
       "alias": []
     },
     {
@@ -841,6 +877,11 @@
       "alias": []
     },
     {
+      "nama": "Sufyan bin Fuad Baswedan",
+      "tampil": "Ustadz Dr. Sufyan bin Fuad Baswedan, M.A.",
+      "alias": []
+    },
+    {
       "nama": "Sulam Mustaroja",
       "tampil": "Ust. Sulam Mustaroja",
       "alias": []
@@ -870,6 +911,11 @@
       "tampil": "Ustadzaat Pengajar Tahsin",
       "alias": [],
       "perempuan": true
+    },
+    {
+      "nama": "Yakhsyallah Mansur",
+      "tampil": "K.H. Drs. Yakhsyallah Mansur, M.A.",
+      "alias": []
     },
     {
       "nama": "Yovin Abu Hammam",
@@ -928,5 +974,5 @@
     }
   ],
   "gagal": [],
-  "id_tertinggi": 849
+  "id_tertinggi": 865
 }
