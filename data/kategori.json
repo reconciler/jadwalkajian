@@ -907,6 +907,11 @@
       "alias": []
     },
     {
+      "nama": "Ustadz Dr. Emha Hasan Ayatullah, Ustadz Dr. Fachri Basyarahil, dan Ustadz Dr. Irsyad Hasan",
+      "tampil": "Ustadz Dr. Emha Hasan Ayatullah, Ustadz Dr. Fachri Basyarahil, dan Ustadz Dr. Irsyad Hasan",
+      "alias": []
+    },
+    {
       "nama": "Ustadz Ganjar Abu Muhammad & Tim",
       "tampil": "Ustadz Ganjar Abu Muhammad & Tim",
       "alias": []
@@ -979,5 +984,5 @@
     }
   ],
   "gagal": [],
-  "id_tertinggi": 866
+  "id_tertinggi": 868
 }
