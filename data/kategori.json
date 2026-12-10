@@ -326,6 +326,11 @@
       "alias": []
     },
     {
+      "nama": "Ahmad Isrofiel Mardlatillah",
+      "tampil": "Ustadz Ahmad Isrofiel Mardlatillah, M.A.",
+      "alias": []
+    },
+    {
       "nama": "Ahmad Ridwan",
       "tampil": "Ustadz Dr. Ahmad Ridwan, Lc., M.A.",
       "alias": []
@@ -974,5 +979,5 @@
     }
   ],
   "gagal": [],
-  "id_tertinggi": 865
+  "id_tertinggi": 866
 }
