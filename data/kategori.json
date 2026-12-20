@@ -430,6 +430,11 @@
       "alias": []
     },
     {
+      "nama": "Cecep Nurohman",
+      "tampil": "Ustadz Cecep Nurohman, M.A.",
+      "alias": []
+    },
+    {
       "nama": "Cecep Rahmat",
       "tampil": "Ustadz DR. Cecep Rahmat, Lc., M.Ag",
       "alias": []
@@ -475,6 +480,11 @@
       "alias": []
     },
     {
+      "nama": "Emha Hasan Ayatullah",
+      "tampil": "Ustadz Dr. Emha Hasan Ayatullah, M.A.",
+      "alias": []
+    },
+    {
       "nama": "Ending Bahruddin",
       "tampil": "Dr. H. Ending Bahruddin, M.Ag.",
       "alias": []
@@ -482,6 +492,11 @@
     {
       "nama": "Erfandoni Tarmizi",
       "tampil": "Ustadz Erfandoni Tarmizi, LC., M.HI",
+      "alias": []
+    },
+    {
+      "nama": "Erwandi Tarmizi",
+      "tampil": "Ustadz Dr. Erwandi Tarmizi, M.A.",
       "alias": []
     },
     {
@@ -627,6 +642,11 @@
       "alias": []
     },
     {
+      "nama": "Kurnaedi",
+      "tampil": "Ustadz Kurnaedi, Lc., M.Pd., M.H.",
+      "alias": []
+    },
+    {
       "nama": "Luthfi Abdul Jabbar",
       "tampil": "Ustadz Luthfi Abdul Jabbar, Lc.",
       "alias": []
@@ -763,6 +783,16 @@
     {
       "nama": "Muhammad Yahya",
       "tampil": "Ustadz Muhammad Yahya, Lc",
+      "alias": []
+    },
+    {
+      "nama": "Muhammad Yasir",
+      "tampil": "Ustadz Dr. Muhammad Yasir, M.A.",
+      "alias": []
+    },
+    {
+      "nama": "Mukhlis Yusuf Arbi",
+      "tampil": "KH. Mukhlis Yusuf Arbi, Lc., MA",
       "alias": []
     },
     {
@@ -984,5 +1014,5 @@
     }
   ],
   "gagal": [],
-  "id_tertinggi": 868
+  "id_tertinggi": 884
 }
