@@ -281,6 +281,11 @@
       "alias": []
     },
     {
+      "nama": "Abu Ja'far Cecep",
+      "tampil": "Dr. Abu Ja'far Cecep",
+      "alias": []
+    },
+    {
       "nama": "Abu Jarir Ari Triono",
       "tampil": "Ustadz Dr. Abu Jarir Ari Triono, Lc., M.A.",
       "alias": []
@@ -288,6 +293,11 @@
     {
       "nama": "Abu Usaid Heryadi",
       "tampil": "Ustadz Dr. Abu Usaid Heryadi, Lc., M.A.",
+      "alias": []
+    },
+    {
+      "nama": "Abu Usamah Syamsul Hadi",
+      "tampil": "Abu Usamah Syamsul Hadi",
       "alias": []
     },
     {
@@ -515,6 +525,11 @@
       "alias": []
     },
     {
+      "nama": "Emha Hasan Nasrullah",
+      "tampil": "Ustadz Dr. Emha Hasan Nasrullah",
+      "alias": []
+    },
+    {
       "nama": "Ending Bahruddin",
       "tampil": "Dr. H. Ending Bahruddin, M.Ag.",
       "alias": []
@@ -527,6 +542,11 @@
     {
       "nama": "Erwandi Tarmizi",
       "tampil": "Ustadz Dr. Erwandi Tarmizi, M.A.",
+      "alias": []
+    },
+    {
+      "nama": "Fachri Basyarahil",
+      "tampil": "Ustadz Dr. Fachri Basyarahil",
       "alias": []
     },
     {
@@ -662,6 +682,11 @@
       "alias": []
     },
     {
+      "nama": "Kak Abu Lukman",
+      "tampil": "Kak Abu Lukman",
+      "alias": []
+    },
+    {
       "nama": "Kak Yogi Kusprayogi",
       "tampil": "Kak Yogi Kusprayogi, M.Psi., Psikolog",
       "alias": []
@@ -791,6 +816,11 @@
     {
       "nama": "Muhammad Hanif Ridho",
       "tampil": "Ustadz Muhammad Hanif Ridho, Lc., MA",
+      "alias": []
+    },
+    {
+      "nama": "Muhammad Ibrahim Muslim",
+      "tampil": "Ustadz Muhammad Ibrahim Muslim",
       "alias": []
     },
     {
@@ -1069,5 +1099,5 @@
     }
   ],
   "gagal": [],
-  "id_tertinggi": 906
+  "id_tertinggi": 943
 }
