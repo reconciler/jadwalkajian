@@ -286,8 +286,18 @@
       "alias": []
     },
     {
+      "nama": "Abu Usaid Heryadi",
+      "tampil": "Ustadz Dr. Abu Usaid Heryadi, Lc., M.A.",
+      "alias": []
+    },
+    {
       "nama": "Abu Ya'la Kurnaedi",
       "tampil": "Abu Ya'la Kurnaedi, Lc.",
+      "alias": []
+    },
+    {
+      "nama": "Abu Yahya Badrusalam",
+      "tampil": "Ustadz Abu Yahya Badrusalam, Lc",
       "alias": []
     },
     {
@@ -296,8 +306,18 @@
       "alias": []
     },
     {
+      "nama": "Aep Saepullah Ibnu Ahmad",
+      "tampil": "Ustadz Aep Saepullah Ibnu Ahmad, Lc",
+      "alias": []
+    },
+    {
       "nama": "Agam Bayu Suyanto",
       "tampil": "Dr. KH. Agam Bayu Suyanto, M.B.A.",
+      "alias": []
+    },
+    {
+      "nama": "Agil Pradana",
+      "tampil": "Ustadz Agil Pradana, Lc",
       "alias": []
     },
     {
@@ -403,6 +423,11 @@
       "alias": []
     },
     {
+      "nama": "Asatidzah TPA",
+      "tampil": "Asatidzah TPA",
+      "alias": []
+    },
+    {
       "nama": "Assim Al Hakeem",
       "tampil": "Sheikh Assim Al Hakeem",
       "alias": []
@@ -437,6 +462,11 @@
     {
       "nama": "Cecep Rahmat",
       "tampil": "Ustadz DR. Cecep Rahmat, Lc., M.Ag",
+      "alias": []
+    },
+    {
+      "nama": "Chandra Abbas Doumoti",
+      "tampil": "Ustadz Chandra Abbas Doumoti",
       "alias": []
     },
     {
@@ -557,6 +587,11 @@
       "alias": []
     },
     {
+      "nama": "Haryanto",
+      "tampil": "Ustadz Haryanto",
+      "alias": []
+    },
+    {
       "nama": "Herfi G Faizi",
       "tampil": "Ustadz Herfi G Faizi, Lc., M.Ag",
       "alias": []
@@ -574,6 +609,11 @@
     {
       "nama": "Hudzaifah bin Muhammad",
       "tampil": "Ustadz Hudzaifah bin Muhammad",
+      "alias": []
+    },
+    {
+      "nama": "Ibnu Awwaliansyah",
+      "tampil": "Ustadz Dr. Ibnu Awwaliansyah, M.Ag",
       "alias": []
     },
     {
@@ -704,6 +744,11 @@
       ]
     },
     {
+      "nama": "Mohamad Nursamsul Qomar",
+      "tampil": "Ustadz Mohamad Nursamsul Qomar, Lc",
+      "alias": []
+    },
+    {
       "nama": "Muchlis M. Hanafi",
       "tampil": "K.H. Dr. Muchlis M. Hanafi, M.A.",
       "alias": []
@@ -741,6 +786,11 @@
     {
       "nama": "Muhammad Halid Syar'ie",
       "tampil": "Ustadz Muhammad Halid Syar'ie, Lc.",
+      "alias": []
+    },
+    {
+      "nama": "Muhammad Hanif Ridho",
+      "tampil": "Ustadz Muhammad Hanif Ridho, Lc., MA",
       "alias": []
     },
     {
@@ -902,6 +952,11 @@
       "alias": []
     },
     {
+      "nama": "Sofyan Chalid Ruray",
+      "tampil": "Ustadz Sofyan Chalid Ruray, Lc",
+      "alias": []
+    },
+    {
       "nama": "Sri Sabbahatun",
       "tampil": "Dr. Hj. Sri Sabbahatun, Lc., M.E.",
       "alias": []
@@ -1014,5 +1069,5 @@
     }
   ],
   "gagal": [],
-  "id_tertinggi": 884
+  "id_tertinggi": 906
 }
